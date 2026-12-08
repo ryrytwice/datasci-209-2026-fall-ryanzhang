@@ -7,8 +7,9 @@ import sqlite3
 APP_FOLDER = os.path.dirname(os.path.realpath(__file__))
 
 @app.route('/')
-def knicks_final_proj():
-    return render_template("knicks_lineup_fit_final_viz.html")
+def w209():
+    file='about9.jpg'
+    return render_template('w209.html',file=file)
 
 @app.route("/map")
 def hello():
@@ -53,10 +54,6 @@ def get_nationality():
 @app.route("/knicks")
 def lineups_html():
     return render_template("knicks_lineup_fit_altair_spacing.html")
-
-@app.route("/final_project_Knicks_swaps")
-def knicks_final_proj():
-    return render_template("knicks_lineup_fit_final_viz.html")
 
 if __name__ == '__main__':
     app.run()
