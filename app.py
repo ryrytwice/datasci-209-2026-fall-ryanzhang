@@ -7,6 +7,10 @@ import sqlite3
 APP_FOLDER = os.path.dirname(os.path.realpath(__file__))
 
 @app.route("/")
+def homepage():
+    return '<img src="/static/about9.jpg" alt="About">'
+
+@app.route("/lineup_fit")
 def knicks_final_proj():
     return render_template("knicks_lineup_fit_final_viz.html")
 
