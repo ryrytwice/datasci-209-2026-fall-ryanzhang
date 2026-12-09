@@ -12,7 +12,7 @@ def homepage():
 
 @app.route("/lineup_fit")
 def knicks_final_proj():
-    return render_template("knicks_lineup_fit_final_viz.html")
+    return render_template("index_corrected_knicks_lineup_fit.html")
 
 @app.route("/map")
 def hello():
